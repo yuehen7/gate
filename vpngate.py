@@ -68,7 +68,9 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
+  "saas.sin.fan:443",
   "cf.3666888.xyz:443",
+  "cf.0sm.com:443",
   "www.carousell.sg:443",
   "www.giannidelprete.it:443",
   "www.sloomb.com:443",
@@ -78,11 +80,15 @@ DEFAULT_EDGE_HOSTS = [
   "stores.staples.com:443",
   "serviceshub.samsclub.com:443",
   "www.udacity.com:443",
+  "icook.tw:443",
+  "cf.0sm.com:8443",
+  "saas.sin.fan:8443",
   "egov.uscis.gov:8443",
   "staticdelivery.nexusmods.com:8443",
   "www.vmware.com:8443",
   "stores.staples.com:8443",
-  "www.gov.il:8443"
+  "www.gov.il:8443",
+  "icook.tw:8443"
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
