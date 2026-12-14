@@ -68,38 +68,18 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
-    # 443 优选域名（20 个三网优化核心池）
-    "mfa.gov.ua:443",
     "saas.sin.fan:443",
-    "store.ubi.com:443",
-    "openai.com:443",
-    "cf.0sm.com:443",
-    "www.shopify.com:443",
-    "cf.877774.xyz:443",
-    "cdns.doon.eu.org:443",
-    "cdn.664667.xyz:443",
-    "www.nexusmods.com:443",
-    "cf.090227.xyz:443",
-    "cloudflare.182682.xyz:443",
-    "cf.licdn.top:443",
-    "freeyx.cloudflare88.eu.org:443",
-    "bestcf.onecf.eu.org:443",
-    "icook.tw:443",
-    "www.visa.com.sg:443",
-    "www.csgo.com:443",
-    "ip.sb:443",
-    "www.cloudflare-cn.com:443",
-    # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "saas.sin.fan:8443",
-    "cf.090227.xyz:8443",
-    "cloudflare.182682.xyz:8443",
-    "cf.877774.xyz:8443",
-    "cf.0sm.com:8443",
-    "openai.com:8443",
-    "www.shopify.com:8443",
-    "www.visa.com.sg:8443",
-    "icook.tw:8443",
+    "www.visa.com.sg:443",   
+    "www.visa.com.sg:8443",   
+    "cf.877774.xyz:443",
+    "cf.877774.xyz:8443",  
+    "cf.0sm.com:443",
+    "cf.0sm.com:8443",    
+    "ip.sb:443"
     "ip.sb:8443"
+    "icook.tw:443",
+    "icook.tw:8443"
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
